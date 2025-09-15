@@ -1,0 +1,32 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1757940151
+Evil Imposter.glb::PackedScene::8033204133910092424::1757938880::1757938880::1::::<><><>0<>0<>434d259190f869e493252807be804d66<>res://.godot/imported/Evil Imposter.glb-1ddbd3de1f2f43bf4dd53a438728c9d6.scn::
+game19.ogg::AudioStreamOggVorbis::848372939052134848::1757940151::1757940152::1::::<><><>0<>0<>a8b20ca4d7b02a6e084335e5b9044109<>res://.godot/imported/game19.ogg-02c50a14e7fa2dde7e30ea10581e5ee4.oggvorbisstr::
+game-music-loop-19-153393.mp3::AudioStreamMP3::950844865286361315::1757940058::1757940059::1::::<><><>0<>0<>22f9b25e270010d91908512079614e14<>res://.godot/imported/game-music-loop-19-153393.mp3-7b77cb49afa159efcb4c45bec96c905b.mp3str::
+icon.webp::CompressedTexture2D::27118964165343846::1707179290::1757932461::1::::<><><>0<>0<>2765b228073266418cb0e013965e5088<>res://.godot/imported/icon.webp-e94f9a68b0f625a567a797079e4d325f.ctex::
+Main.gd::GDScript::6440658426647586689::1707179290::0::1::::<>Node<><>0<>0<><>::
+Main.tscn::PackedScene::1946344858681233962::1757939853::0::1::::<><><>0<>0<><>::uid://cx05x6akktrjt::::res://Main.gd<>uid://dp478jyugrn7o::::res://Player.tscn<>uid://ha0ar5s2c3m4::::res://Mob.tscn<>uid://cqquurjk1i7yw::::res://ui_theme.tres<>uid://cep5rbb8o6wbs::::res://ScoreLabel.gd<>uid://mqtxwp7aw2as::::res://Tree.glb<>uid://n2vkshu6bbik::::res://Tree Stump.glb<>uid://ojffxn8y7x7b::::res://TH Krub Bold.ttf
+Mob.gd::GDScript::6203342369584920478::1707179290::0::1::::<>CharacterBody3D<><>0<>0<><>::
+Mob.tscn::PackedScene::492840770380503333::1757939846::0::1::::<><><>0<>0<><>::uid://cum7e30d1ge6a::::res://Mob.gd<>uid://dmplx0mxmuotk::::res://Evil Imposter.glb
+MusicPlayer.tscn::PackedScene::-1::1707179290::0::1::::<><><>0<>0<><>::res://art/House In a Forest Loop.ogg
+Ninja.glb::PackedScene::7787491904249908711::1757933467::1757933481::1::::<><><>0<>0<>e6b4b84119f613439cc032f31ae67db1<>res://.godot/imported/Ninja.glb-2f9b9181cdbfbcab7a6414527a522905.scn::
+Player.gd::GDScript::6171704130981561333::1711382817::0::1::::<>CharacterBody3D<><>0<>0<><>::
+Player.tscn::PackedScene::8273964046187778922::1757939846::0::1::::<><><>0<>0<><>::uid://ct6vchseg77l6::::res://Player.gd<>uid://di7k4bdshosq6::::res://Ninja.glb
+README.md::TextFile::-1::1707179290::0::1::::<><><>0<>0<><>::
+ScoreLabel.gd::GDScript::5086414332116081604::1707179290::0::1::::<>Label<><>0<>0<><>::
+TH Krub Bold.ttf::FontFile::1001536954304585341::1757939678::1757939678::1::::<><><>0<>0<>0b037e632a068e100c56c0df1f1f9ff6<>res://.godot/imported/TH Krub Bold.ttf-f1b5c7f4784c2e99319b518e4f1caa53.fontdata::
+Tree Stump.glb::PackedScene::969487038625288790::1757939452::1757939452::1::::<><><>0<>0<>bb5924a1bf5b446410d6ed4e51a6a5ba<>res://.godot/imported/Tree Stump.glb-882d511fcd777c56d62ed9ff9ba5ff46.scn::
+Tree.glb::PackedScene::876492043984319342::1757939199::1757939200::1::::<><><>0<>0<>845a2f24720954a3197b6479672db673<>res://.godot/imported/Tree.glb-49ac357d51f418929514cc1780e9f8a2.scn::
+ui_theme.tres::Theme::5930143872682747302::1707179290::0::1::::<><><>0<>0<><>::uid://cyxhh7ddkn62q::::res://fonts/Montserrat-Medium.ttf
+::res://art/::1757932461
+body.tres::StandardMaterial3D::-1::1707179290::0::1::::<><><>0<>0<><>::
+eye.tres::StandardMaterial3D::-1::1707179290::0::1::::<><><>0<>0<><>::
+House In a Forest Loop.ogg::AudioStreamOggVorbis::6912470962729766485::1707179290::1757932461::1::::<><><>0<>0<>ca11219f684f6cd2af90d4e6cdaead58<>res://.godot/imported/House In a Forest Loop.ogg-1a6a72ae843ad792b7039931227e8d50.oggvorbisstr::
+mob.glb::PackedScene::2952940687663745631::1707179290::1757932461::1::::<><><>0<>0<>a780a1250ec97030b0168a6a0460c3f3<>res://.godot/imported/mob.glb-3afb43c03b9d1598b6af5154e2543eac.scn::
+mob_body.tres::StandardMaterial3D::-1::1707179290::0::1::::<><><>0<>0<><>::
+mob_eye.tres::StandardMaterial3D::-1::1707179290::0::1::::<><><>0<>0<><>::
+player.glb::PackedScene::8964461739428881931::1707179290::1757932461::1::::<><><>0<>0<>888faf6ae4281eadd09c6bedcc72b9b7<>res://.godot/imported/player.glb-08dcfb373480a049995065542e37637b.scn::
+pupil.tres::StandardMaterial3D::-1::1707179290::0::1::::<><><>0<>0<><>::
+::res://fonts/::1757932461
+LICENSE.txt::TextFile::-1::1707179290::0::1::::<><><>0<>0<><>::
+Montserrat-Medium.ttf::FontFile::6505293508080888906::1707179290::1757932461::1::::<><><>0<>0<>07233739ee8ed56ec1cb0f04a4ff2983<>res://.godot/imported/Montserrat-Medium.ttf-e832861e4ad4110e172112dc430c04b0.fontdata::
